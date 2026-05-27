@@ -1,0 +1,6 @@
+{
+  "name": "EX Mutirão Global",
+  "description": "Plataforma de voluntariado e mutirões ecológicos e comunitários conectada ao portal EX.TV.BR. Junte-se a ações coletivas em cidades de todo o mundo, adicione sua região e mobilize sua comunidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
